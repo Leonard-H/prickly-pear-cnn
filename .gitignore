@@ -1,0 +1,16 @@
+zzid_train/
+__pycache__/
+*.pth
+19/
+17/ac_consensus/
+17/ac_verified/
+17/results/
+serengeti/training/
+serengeti/testing/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.csv
+serengeti/dataframes/all_images.csv
+arora/

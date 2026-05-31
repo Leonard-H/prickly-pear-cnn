@@ -1,0 +1,19 @@
+This file contains the various random seeds used for repeating the experiments.
+
+#1 (no label)
+to split training / validation: 5
+for trainloader / testloader: 5
+to balance dataset: 42
+to augment dataset: 42
+
+#2
+to split training / validation: 6
+for trainloader / testloader: 6
+to balance dataset: 43
+to augment dataset: 43
+
+#3
+to split training / validation: 7
+for trainloader / testloader: 7
+to balance dataset: 44
+to augment dataset: 44
